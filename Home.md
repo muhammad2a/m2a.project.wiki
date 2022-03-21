@@ -1,1 +1,0 @@
-Hello, I'm Ali.. Bachelor of Computer Science from the Universitas Komputer Indonesia, majoring in computer systems studies. i am very interested in the field of arduino microcontrollers and such. here I will share what projects I have been working on..
